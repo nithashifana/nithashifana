@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @nithashifana
 - 👀 I’m interested in programming.
-- 🌱 I’m currently learning Web Development
+- 🌱 I’m currently learning AI/ML
 - 💞️ I’m looking to collaborate on a major project which will develop my skill to work in team.
 
 <!---
